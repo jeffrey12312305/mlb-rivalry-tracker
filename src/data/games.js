@@ -4260,6 +4260,401 @@ export const games = [
         "inning": 8
       }
     ]
+  },
+  {
+    "showGameId": "1957442092",
+    "id": 43,
+    "series": "Series 11",
+    "game": 1,
+    "home": "Barbaros",
+    "winner": "Heat",
+    "barbaros": {
+      "runs": 8,
+      "hits": 18,
+      "errors": 0,
+      "hrs": 2,
+      "rbi": 8,
+      "strikeouts": 4
+    },
+    "heat": {
+      "runs": 9,
+      "hits": 16,
+      "errors": 0,
+      "hrs": 2,
+      "rbi": 9,
+      "strikeouts": 7
+    },
+    "mvp": "Pending review",
+    "notes": "Imported from MLB The Show game page. MVP and narrative pending review.",
+    "playerBox": {
+      "heat": [
+        {
+          "player": "Simpson",
+          "pos": "LF",
+          "ab": 6,
+          "r": 1,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0,
+          "avg": ".333"
+        },
+        {
+          "player": "Crow-Armstrong",
+          "pos": "CF",
+          "ab": 6,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2,
+          "avg": ".167"
+        },
+        {
+          "player": "Tatis Jr.",
+          "pos": "RF",
+          "ab": 4,
+          "r": 2,
+          "h": 2,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0,
+          "avg": ".500"
+        },
+        {
+          "player": "Alvarez",
+          "pos": "DH",
+          "ab": 4,
+          "r": 2,
+          "h": 2,
+          "rbi": 3,
+          "bb": 1,
+          "so": 0,
+          "avg": ".500"
+        },
+        {
+          "player": "Rafaela",
+          "pos": "2B",
+          "ab": 5,
+          "r": 1,
+          "h": 3,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1,
+          "avg": ".600"
+        },
+        {
+          "player": "Contreras",
+          "pos": "C",
+          "ab": 5,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1,
+          "avg": ".200"
+        },
+        {
+          "player": "Clemens",
+          "pos": "1B",
+          "ab": 4,
+          "r": 1,
+          "h": 4,
+          "rbi": 4,
+          "bb": 1,
+          "so": 0,
+          "avg": "1.000"
+        },
+        {
+          "player": "Figgins",
+          "pos": "3B",
+          "ab": 4,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 2,
+          "avg": ".000"
+        },
+        {
+          "player": "Tulowitzki",
+          "pos": "SS",
+          "ab": 5,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1,
+          "avg": ".200"
+        }
+      ],
+      "barbaros": [
+        {
+          "player": "Tatis Jr.",
+          "pos": "RF",
+          "ab": 5,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0,
+          "avg": ".200"
+        },
+        {
+          "player": "Biggio",
+          "pos": "2B",
+          "ab": 5,
+          "r": 0,
+          "h": 2,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0,
+          "avg": ".400"
+        },
+        {
+          "player": "Mantle",
+          "pos": "LF",
+          "ab": 5,
+          "r": 1,
+          "h": 3,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0,
+          "avg": ".600"
+        },
+        {
+          "player": "McCarthy",
+          "pos": "DH",
+          "ab": 5,
+          "r": 2,
+          "h": 2,
+          "rbi": 2,
+          "bb": 0,
+          "so": 2,
+          "avg": ".400"
+        },
+        {
+          "player": "Carrigg",
+          "pos": "1B",
+          "ab": 5,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1,
+          "avg": ".200"
+        },
+        {
+          "player": "Crow-Armstrong",
+          "pos": "CF",
+          "ab": 5,
+          "r": 1,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0,
+          "avg": ".400"
+        },
+        {
+          "player": "Wagner",
+          "pos": "SS",
+          "ab": 5,
+          "r": 1,
+          "h": 3,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0,
+          "avg": ".600"
+        },
+        {
+          "player": "Beltre",
+          "pos": "3B",
+          "ab": 5,
+          "r": 1,
+          "h": 1,
+          "rbi": 4,
+          "bb": 0,
+          "so": 1,
+          "avg": ".200"
+        },
+        {
+          "player": "Salas",
+          "pos": "C",
+          "ab": 5,
+          "r": 2,
+          "h": 3,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0,
+          "avg": ".600"
+        }
+      ]
+    },
+    "pitchingBox": {
+      "barbaros": [
+        {
+          "player": "Scherzer",
+          "ip": "1.1",
+          "h": 2,
+          "r": 1,
+          "er": 1,
+          "bb": 2,
+          "so": 1
+        },
+        {
+          "player": "Williams",
+          "ip": "3.1",
+          "h": 5,
+          "r": 2,
+          "er": 2,
+          "bb": 1,
+          "so": 4
+        },
+        {
+          "player": "Rogers",
+          "ip": "1.0",
+          "h": 5,
+          "r": 4,
+          "er": 4,
+          "bb": 0,
+          "so": 0,
+          "decision": "L"
+        },
+        {
+          "player": "Miller",
+          "ip": "0.1",
+          "h": 2,
+          "r": 2,
+          "er": 2,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "player": "Antone",
+          "ip": "2.0",
+          "h": 2,
+          "r": 0,
+          "er": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "player": "Chapman",
+          "ip": "1.0",
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0
+        }
+      ],
+      "heat": [
+        {
+          "player": "Hernandez",
+          "ip": "4.0",
+          "h": 9,
+          "r": 5,
+          "er": 5,
+          "bb": 0,
+          "so": 3
+        },
+        {
+          "player": "Kerr",
+          "ip": "2.0",
+          "h": 4,
+          "r": 2,
+          "er": 2,
+          "bb": 0,
+          "so": 1,
+          "decision": "W"
+        },
+        {
+          "player": "Iglesias",
+          "ip": "1.0",
+          "h": 1,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0,
+          "decision": "H"
+        },
+        {
+          "player": "Bell",
+          "ip": "1.0",
+          "h": 3,
+          "r": 1,
+          "er": 1,
+          "bb": 0,
+          "so": 0,
+          "decision": "H"
+        },
+        {
+          "player": "O'Day (S)",
+          "ip": "1.0",
+          "h": 1,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0
+        }
+      ]
+    },
+    "specialPlays": [
+      {
+        "team": "heat",
+        "player": "Alvarez",
+        "type": "HR",
+        "inning": 2
+      },
+      {
+        "team": "barbaros",
+        "player": "Wagner",
+        "type": "SB",
+        "inning": 2
+      },
+      {
+        "team": "heat",
+        "player": "Tatis Jr.",
+        "type": "2B",
+        "inning": 3
+      },
+      {
+        "team": "barbaros",
+        "player": "Beltre",
+        "type": "HR",
+        "inning": 4
+      },
+      {
+        "team": "heat",
+        "player": "Tatis Jr.",
+        "type": "2B",
+        "inning": 6
+      },
+      {
+        "team": "heat",
+        "player": "Clemens",
+        "type": "HR",
+        "inning": 6
+      },
+      {
+        "team": "barbaros",
+        "player": "McCarthy",
+        "type": "HR",
+        "inning": 7
+      },
+      {
+        "team": "barbaros",
+        "player": "Tatis Jr.",
+        "type": "2B",
+        "inning": 8
+      },
+      {
+        "team": "barbaros",
+        "player": "Wagner",
+        "type": "SB",
+        "inning": 9
+      }
+    ]
   }
 ];
 
